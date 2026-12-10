@@ -1,0 +1,129 @@
+{
+  "period": "Sep 2026 (synthetic demo data)",
+  "currency": "EGP",
+  "totals": {
+    "shopify_revenue": 693260,
+    "test_orders": 1770,
+    "cancelled": 23430,
+    "returned": 66740,
+    "refunded": 510,
+    "pending": 30880,
+    "missing": 1510,
+    "conflict": 0,
+    "delivered_adjustment": 0,
+    "delivered_cash": 568420,
+    "collected_cod": 455460,
+    "collected_card": 112960,
+    "collected_other": 0,
+    "residual": 0,
+    "gap": 124840,
+    "gap_pct_of_checkout": 18,
+    "checkout_over_collected_pct": 22,
+    "shipping_lost_on_returns": 2565,
+    "orders": 572,
+    "test_order_count": 2,
+    "eligible_orders": 570,
+    "matched_orders": 569,
+    "missing_orders": 1,
+    "conflict_orders": 0,
+    "match_coverage_pct": 99.8,
+    "delivered_orders": 463,
+    "returned_orders": 57,
+    "cancelled_orders": 23,
+    "refunded_orders": 1,
+    "pending_orders": 25,
+    "return_rate_pct": 10.9
+  },
+  "campaigns": [
+    {
+      "campaign": "Demo_Prospecting_Broad",
+      "in_meta": true,
+      "in_shopify": true,
+      "spend": 42000,
+      "meta_purchases": 233,
+      "shopify_orders": 205,
+      "delivered_orders": 157,
+      "meta_value": 271775,
+      "shopify_value": 239390,
+      "cash_collected": 181440,
+      "roas_meta": 6.47,
+      "roas_shopify": 5.7,
+      "roas_real": 4.32,
+      "return_rate_pct": 18.2,
+      "cost_per_delivered": 268
+    },
+    {
+      "campaign": "Demo_Creator_Video",
+      "in_meta": true,
+      "in_shopify": true,
+      "spend": 21000,
+      "meta_purchases": 139,
+      "shopify_orders": 111,
+      "delivered_orders": 87,
+      "meta_value": 168221,
+      "shopify_value": 134010,
+      "cash_collected": 110100,
+      "roas_meta": 8.01,
+      "roas_shopify": 6.38,
+      "roas_real": 5.24,
+      "return_rate_pct": 9.4,
+      "cost_per_delivered": 241
+    },
+    {
+      "campaign": "Demo_Retargeting_30d",
+      "in_meta": true,
+      "in_shopify": true,
+      "spend": 14000,
+      "meta_purchases": 167,
+      "shopify_orders": 135,
+      "delivered_orders": 116,
+      "meta_value": 210258,
+      "shopify_value": 170470,
+      "cash_collected": 149460,
+      "roas_meta": 15.02,
+      "roas_shopify": 12.18,
+      "roas_real": 10.68,
+      "return_rate_pct": 5.6,
+      "cost_per_delivered": 121
+    },
+    {
+      "campaign": "(organic / direct)",
+      "in_meta": false,
+      "in_shopify": true,
+      "spend": null,
+      "meta_purchases": null,
+      "shopify_orders": 119,
+      "delivered_orders": 103,
+      "meta_value": null,
+      "shopify_value": 147620,
+      "cash_collected": 127420,
+      "roas_meta": null,
+      "roas_shopify": null,
+      "roas_real": null,
+      "return_rate_pct": 5.5,
+      "cost_per_delivered": null
+    }
+  ],
+  "issues": [
+    {
+      "type": "duplicate_row",
+      "order": "#1041",
+      "copies": 2
+    },
+    {
+      "type": "missing_in_sheet",
+      "order": "#1078",
+      "amount": 1510
+    },
+    {
+      "type": "test_order",
+      "order": "#9001",
+      "amount": 1260
+    },
+    {
+      "type": "test_order",
+      "order": "#9002",
+      "amount": 510
+    }
+  ]
+}
