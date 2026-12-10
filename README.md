@@ -1,5 +1,7 @@
 # Revenue reconciliation (COD store)
 
+[![CI](https://github.com/iAnasAhmed/revenue-reconciliation/actions/workflows/ci.yml/badge.svg)](https://github.com/iAnasAhmed/revenue-reconciliation/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Case study: https://anasahmed-portfolio.pages.dev/projects/revenue-reconciliation/
 
 How much of checkout revenue became recorded collected value, what explains the gap, and how that changes campaign ROAS. **Synthetic demo data only.**
