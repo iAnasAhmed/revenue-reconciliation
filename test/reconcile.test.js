@@ -138,9 +138,11 @@ test('demo fixture reproduces the saved regression baseline', () => {
   balanced(T);
 });
 
-test('case study figures match the generated summary', () => {
+// Cross-checks the write-up in the portfolio workspace (../CASE-STUDIES.md). Skipped when the repo runs alone.
+const CASE_STUDIES = path.join(__dirname, '..', '..', 'CASE-STUDIES.md');
+test('case study figures match the generated summary', { skip: !fs.existsSync(CASE_STUDIES) && 'CASE-STUDIES.md is not in this repo' }, () => {
   const s = require('../summary.json');
-  const cs = fs.readFileSync(path.join(__dirname, '..', '..', 'CASE-STUDIES.md'), 'utf8');
+  const cs = fs.readFileSync(CASE_STUDIES, 'utf8');
   const sec = cs.slice(cs.indexOf('## 2.'), cs.indexOf('## 3.'));
   const n = (v) => v.toLocaleString('en-US');
   const p = s.campaigns.find((c) => c.campaign === 'Demo_Prospecting_Broad');

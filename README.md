@@ -28,11 +28,9 @@ Generated files: the three CSVs (by `generate-data.js`), `summary.json`, `summar
 ```
 node generate-data.js
 node reconcile.js
-node --test test/reconcile.test.js
+node --test
 ```
-Then, from the portfolio root, run `node scripts/export-web-data.js` and rebuild with `cd web && npm run build`.
+Needs Node 20 or newer. No install step: it uses only Node's built-in modules. `summary.json` holds the result the case study page shows.
 
 ## Limitations
 There are no payout or settlement records and no product costs. One currency, one month. Pending orders may still be paid.
-
-To publish the standalone demo inside New_Portfolio (served at `/demos/02-revenue-reconciliation/`), run `node scripts/build-demo-02.js` from the portfolio root.
